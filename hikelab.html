@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HikeLab Cloud — Fast, Secure, Scalable Hosting | hikelab.in</title>
+  <meta name="description" content="HikeLab Cloud — Managed cloud hosting, VPS, object storage, CDN and 24/7 support. Built for performance and scale." />
+  <link rel="icon" href="/favicon.ico" />
+
+  <!-- Google Fonts (fallback-safe) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent:#0066ff;
+      --accent-2:#00a3ff;
+      --muted:#6b7280;
+      --bg:#0f172a;
+      --card:#0b1220;
+      --glass: rgba(255,255,255,0.04);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color:#e6eef8;
+      background: linear-gradient(180deg, #081028 0%, #061427 100%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    /* Container */
+    .container{max-width:1200px;margin:0 auto;padding:36px 20px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700;color:white}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:10px 16px;border-radius:9px;color:white;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;padding:40px 0}
+    h1{font-size:40px;margin:0 0 12px}
+    .lead{color:var(--muted);margin-bottom:20px}
+    .hero .primary-cta{background:var(--accent);padding:14px 18px;border-radius:10px;color:white;text-decoration:none;font-weight:700;margin-right:12px;display:inline-block}
+    .secondary-cta{border:1px solid rgba(255,255,255,0.06);padding:12px 16px;border-radius:10px;color:var(--muted);text-decoration:none;font-weight:700;display:inline-block}
+
+    /* Feature cards */
+    .features{display:flex;gap:18px;margin-top:26px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(3,7,18,0.6)}
+    .card h3{margin:0 0 8px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Pricing */
+    .pricing{display:flex;gap:18px;margin-top:34px}
+    .plan{flex:1;padding:20px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+    .plan .price{font-size:28px;font-weight:800}
+    .plan ul{padding-left:18px}
+    .plan li{margin-bottom:8px;color:var(--muted)}
+    .plan .select{margin-top:12px;display:inline-block;padding:10px 14px;border-radius:9px;background:var(--accent);color:white;text-decoration:none;font-weight:700}
+
+    /* Secondary column */
+    .panel{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .panel h4{margin:0 0 8px}
+    .spec{display:flex;justify-content:space-between;color:var(--muted);padding:6px 0}
+
+    /* Sections */
+    section{padding:36px 0;border-top:1px solid rgba(255,255,255,0.02)}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+
+    /* Footer */
+    footer{padding:30px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+
+    /* Responsive */
+    @media (max-width:1000px){
+      .hero{grid-template-columns:1fr}
+      .hero .panel{order:2}
+    }
+    @media (max-width:640px){
+      h1{font-size:28px}
+      .features{flex-direction:column}
+      .pricing{flex-direction:column}
+      nav{display:none}
+      header{gap:12px}
+    }
+
+    /* Utility */
+    .muted{color:var(--muted)}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.03);font-weight:600}
+
+    /* Simple form styles */
+    input,textarea,select{width:100%;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    button.btn{padding:12px 16px;border-radius:10px;border:0;cursor:pointer}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">HL</div>
+        <div>
+          <div style="font-weight:800">HikeLab</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Cloud Hosting</div>
+        </div>
+      </div>
+
+      <nav aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#docs">Docs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div style="display:flex;gap:12px;align-items:center">
+        <a class="cta" href="#get-started">Get Started</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Hero">
+        <div>
+          <span class="badge">India • Low-latency</span>
+          <h1>Fast, secure cloud hosting for modern apps</h1>
+          <p class="lead">Deploy VMs, managed Kubernetes, object storage and CDN — all with a simple control panel and predictable pricing. Optimized for performance, reliability and developer velocity.</p>
+
+          <div style="margin-top:18px">
+            <a class="primary-cta" href="#pricing">View Plans</a>
+            <a class="secondary-cta" href="#contact">Talk to Sales</a>
+          </div>
+
+          <div class="features" style="margin-top:28px">
+            <div class="card" style="flex:1">
+              <h3>99.99% Uptime</h3>
+              <p>Enterprise-grade SLA with fast failover and multi-zone replication.</p>
+            </div>
+            <div class="card" style="flex:1">
+              <h3>Auto-scaling</h3>
+              <p>Scale horizontally with autoscaling groups or managed Kubernetes.</p>
+            </div>
+            <div class="card" style="flex:1">
+              <h3>Secure by default</h3>
+              <p>Private networking, automated backups and built-in WAF.</p>
+            </div>
+          </div>
+
+          <div style="margin-top:24px;display:flex;gap:10px;align-items:center">
+            <small class="muted">Trusted by startups & SMBs</small>
+            <img src="https://via.placeholder.com/140x28?text=Trust+Logos" alt="Trusted logos" style="height:28px;border-radius:6px;object-fit:cover">
+          </div>
+
+        </div>
+
+        <aside class="panel">
+          <h4>Quick specs</h4>
+          <div class="spec"><span>Regions</span><span>India, EU, APAC</span></div>
+          <div class="spec"><span>Backups</span><span>Automated, daily</span></div>
+          <div class="spec"><span>Support</span><span>24/7 Chat & Email</span></div>
+          <div class="spec"><span>Control</span><span>CLI, API, Web UI</span></div>
+
+          <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+
+          <div style="font-weight:700;font-size:18px;margin-bottom:8px">Create an instance</div>
+          <label style="font-size:13px;color:var(--muted);display:block;margin-bottom:6px">OS</label>
+          <select aria-label="Choose OS">
+            <option>Ubuntu 24.04</option>
+            <option>Debian 12</option>
+            <option>CentOS Stream 9</option>
+          </select>
+
+          <div style="display:flex;gap:8px;margin-top:10px">
+            <input type="number" min="1" value="1" aria-label="vCPU" title="vCPU" style="width:74px"> vCPU
+            <input type="number" min="512" value="1024" aria-label="Memory (MB)" title="Memory" style="width:110px"> MB
+          </div>
+
+          <button class="btn" style="margin-top:12px;background:var(--accent);color:white;width:100%;">Create</button>
+        </aside>
+      </section>
+
+      <section id="features">
+        <div class="container" style="padding:0">
+          <h2 style="margin-top:6px">Platform features</h2>
+          <div class="two-col" style="margin-top:16px">
+            <div>
+              <h3>Compute & Kubernetes</h3>
+              <p class="muted">Choose from general-purpose VMs or fully managed Kubernetes. Day-0 to production in minutes, with load balancers and private networking.</p>
+
+              <h3 style="margin-top:18px">Storage & CDN</h3>
+              <p class="muted">S3-compatible object storage with lifecycle rules, plus a global CDN for fast static delivery.</p>
+
+              <h3 style="margin-top:18px">Security & Compliance</h3>
+              <p class="muted">WAF, DDoS protection, IAM, VPC and ISO-friendly controls to help you meet compliance requirements.</p>
+            </div>
+
+            <div>
+              <div class="card">
+                <h3>Built for developers</h3>
+                <p class="muted">Rich API, CLI, Terraform provider and GitOps integrations so you can automate everything.</p>
+                <div style="margin-top:12px">
+                  <a href="#docs" class="secondary-cta">View docs</a>
+                </div>
+              </div>
+
+              <div style="margin-top:12px;padding:18px;border-radius:12px;background:var(--glass);border:1px solid rgba(255,255,255,0.02)">
+                <h4 style="margin:0 0 6px">Customer story</h4>
+                <p class="muted" style="margin:0">"We migrated to HikeLab and cut costs by 37% while improving latency for our users in India." — SaaS Founder</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing">
+        <div class="container" style="padding:0">
+          <h2>Pricing</h2>
+          <p class="muted">Simple predictable pricing. Pay hourly or monthly. No hidden fees.</p>
+
+          <div class="pricing">
+            <div class="plan">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <div>
+                  <h3 style="margin:0">Starter</h3>
+                  <div class="muted">For hobby projects</div>
+                </div>
+                <div class="price">₹199<span style="font-size:12px;color:var(--muted);font-weight:600">/mo</span></div>
+              </div>
+              <ul>
+                <li>1 vCPU • 1GB RAM</li>
+                <li>25 GB SSD</li>
+                <li>1 TB transfer</li>
+                <li>Basic support</li>
+              </ul>
+              <a class="select" href="#get-started">Select</a>
+            </div>
+
+            <div class="plan" style="border:2px solid rgba(0,102,255,0.25);transform:translateY(-8px);">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <div>
+                  <h3 style="margin:0">Business</h3>
+                  <div class="muted">For production apps</div>
+                </div>
+                <div class="price">₹899<span style="font-size:12px;color:var(--muted);font-weight:600">/mo</span></div>
+              </div>
+              <ul>
+                <li>4 vCPU • 8GB RAM</li>
+                <li>80 GB NVMe</li>
+                <li>5 TB transfer</li>
+                <li>24/7 priority support</li>
+              </ul>
+              <a class="select" href="#get-started">Select</a>
+            </div>
+
+            <div class="plan">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <div>
+                  <h3 style="margin:0">Enterprise</h3>
+                  <div class="muted">Custom for teams</div>
+                </div>
+                <div class="price">Custom</div>
+              </div>
+              <ul>
+                <li>Dedicated instances</li>
+                <li>Private networking & VPN</li>
+                <li>99.99% SLA</li>
+                <li>Dedicated account manager</li>
+              </ul>
+              <a class="select" href="#contact">Contact Sales</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="docs">
+        <div class="container" style="padding:0">
+          <h2>Developer docs</h2>
+          <div style="display:flex;gap:16px;margin-top:12px;flex-wrap:wrap">
+            <a class="card" href="#" style="min-width:200px">API Reference</a>
+            <a class="card" href="#" style="min-width:200px">CLI Guide</a>
+            <a class="card" href="#" style="min-width:200px">Terraform Provider</a>
+            <a class="card" href="#" style="min-width:200px">Kubernetes Quickstart</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="container" style="padding:0">
+          <h2>Contact & Get started</h2>
+          <div class="two-col" style="margin-top:14px">
+            <form onsubmit="handleContact(event)" style="max-width:640px">
+              <label>Name</label>
+              <input id="name" required placeholder="Your full name">
+
+              <label style="margin-top:10px">Email</label>
+              <input id="email" type="email" required placeholder="you@company.com">
+
+              <label style="margin-top:10px">Message</label>
+              <textarea id="message" rows="4" placeholder="Tell us about your project"></textarea>
+
+              <div style="display:flex;gap:10px;margin-top:12px">
+                <button class="btn" type="submit" style="background:var(--accent);color:white">Request demo</button>
+                <button class="btn" type="button" onclick="openChat()" style="background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)">Live chat</button>
+              </div>
+
+            </form>
+
+            <div>
+              <h3>Office</h3>
+              <p class="muted">Bengaluru, India<br>Support: support@hikelab.in<br>Phone: +91 12345 67890</p>
+
+              <h3 style="margin-top:12px">Status</h3>
+              <p class="muted">All systems operational. View real-time status at <a href="#" style="color:var(--accent)">status.hikelab.in</a></p>
+
+              <h3 style="margin-top:12px">Security</h3>
+              <p class="muted">SOC2-ready controls, data encryption in transit and at rest.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>
+        © <span id="year"></span> HikeLab. All rights reserved.
+      </div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <a href="#" class="muted">Privacy</a>
+        <a href="#" class="muted">Terms</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // small client-side interactions
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleContact(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const msg = document.getElementById('message').value;
+      alert('Thanks ' + (name||'there') + '! We received your message. (This is a demo form)');
+      // TODO: wire to backend / API endpoint
+      e.target.reset();
+    }
+
+    function openChat(){
+      alert('Opening live chat... (demo)');
+    }
+  </script>
+</body>
+</html>
